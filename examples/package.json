@@ -132,7 +132,7 @@
     "release-it": "^19.0.4",
     "release-it-pnpm": "^4.6.6",
     "rimraf": "^5.0.1",
-    "rollup": "^3.19.1",
+    "rollup": "^3.30.0",
     "typescript": "~5.8.3",
     "vitest": "^3.2.4"
   },
